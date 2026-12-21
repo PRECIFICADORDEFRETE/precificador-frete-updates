@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.3",
-  "urlDownload": "https://github.com/PRECIFICADORDEFRETE/precificador-frete-updates/releases/download/v1.0.3/Instalador_Precificador_1.0.3.exe",
+  "versao": "1.0.4",
+  "urlDownload": "https://github.com/PRECIFICADORDEFRETE/precificador-frete-updates/releases/download/v1.0.4/Instalador_Precificador_1.0.4.exe",
   "urlTabelaAntt": "https://raw.githubusercontent.com/PRECIFICADORDEFRETE/precificador-frete-updates/main/tabela_antt.json",
   "notas": "Sistema de licenciamento offline (trial de 3 dias), botão dinâmico de status da licença no topo e novo título SPF com versão automática."
 }
