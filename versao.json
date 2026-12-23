@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.8",
-  "urlDownload": "https://github.com/PRECIFICADORDEFRETE/precificador-frete-updates/releases/download/v1.0.8/Instalador_Precificador_1.0.8.exe",
+  "versao": "1.0.9",
+  "urlDownload": "https://github.com/PRECIFICADORDEFRETE/precificador-frete-updates/releases/download/v1.0.9/Instalador_Precificador_1.0.9.exe",
   "urlTabelaAntt": "https://raw.githubusercontent.com/PRECIFICADORDEFRETE/precificador-frete-updates/main/tabela_antt.json",
-  "notas": "Agora você pode estabelecer a margem em reais."
+  "notas": "Duas ou mais rota de trajeto."
 }
