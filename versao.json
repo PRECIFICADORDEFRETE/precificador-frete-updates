@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.9",
-  "urlDownload": "https://github.com/PRECIFICADORDEFRETE/precificador-frete-updates/releases/download/v1.0.9/Instalador_Precificador_1.0.9.exe",
+  "versao": "1.0.10",
+  "urlDownload": "https://https://github.com/PRECIFICADORDEFRETE/precificador-frete-updates/releases/download/v1.0.10/Instalador_Precificador_1.0.10.exe",
   "urlTabelaAntt": "https://raw.githubusercontent.com/PRECIFICADORDEFRETE/precificador-frete-updates/main/tabela_antt.json",
   "notas": "Duas ou mais rota de trajeto."
 }
