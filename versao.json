@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.12",
-  "urlDownload": "https://github.com/PRECIFICADORDEFRETE/precificador-frete-updates/releases/download/v1.0.12/Instalador_Precificador_1.0.12.exe",
+  "versao": "1.0.13",
+  "urlDownload": "https://github.com/PRECIFICADORDEFRETE/precificador-frete-updates/releases/download/v1.0.13/Instalador_Precificador_1.0.13.exe",
   "urlTabelaAntt": "https://raw.githubusercontent.com/PRECIFICADORDEFRETE/precificador-frete-updates/main/tabela_antt.json",
   "notas": "Mais opção de roteirizador. Pesquisar Rota no Google, Corrigindo erro de novas Rotas ."
 }
