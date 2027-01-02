@@ -1,1910 +1,325 @@
 {
-  "Portaria": "Resolução ANTT nº 5.867/2020 (PORT.SUROC Nº 22/2026)",
-  "DataAtualizacao": "2026-09-30",
+  "Portaria": "Resolução ANTT nº 5.867/2020 (Atualização 2027)",
+  "DataAtualizacao": "2027-01-01",
   "Coeficientes": [
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 2,
-      "CCD": 4.1056,
-      "CC": 460.59
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 3,
-      "CCD": 5.2555,
-      "CC": 552.24
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 4,
-      "CCD": 5.9476,
-      "CC": 597.0
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 5,
-      "CCD": 6.8548,
-      "CC": 664.83
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 6,
-      "CCD": 7.5641,
-      "CC": 680.01
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 7,
-      "CCD": 8.2316,
-      "CC": 820.34
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 9,
-      "CCD": 9.4318,
-      "CC": 908.91
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 2,
-      "CCD": 4.1796,
-      "CC": 471.98
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 3,
-      "CCD": 5.3511,
-      "CC": 569.57
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 4,
-      "CCD": 6.1019,
-      "CC": 621.52
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 5,
-      "CCD": 7.0226,
-      "CC": 693.08
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 6,
-      "CCD": 7.7372,
-      "CC": 709.72
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 7,
-      "CCD": 8.37,
-      "CC": 840.5
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 9,
-      "CCD": 9.5909,
-      "CC": 934.76
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 2,
-      "CCD": 4.7095,
-      "CC": 520.07
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 3,
-      "CCD": 6.0159,
-      "CC": 623.27
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 4,
-      "CCD": 6.8646,
-      "CC": 686.63
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 5,
-      "CCD": 7.8666,
-      "CC": 757.98
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 6,
-      "CCD": 8.6661,
-      "CC": 772.35
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 7,
-      "CCD": 9.5884,
-      "CC": 982.76
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 9,
-      "CCD": 10.887,
-      "CC": 1067.06
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 3,
-      "CCD": 5.1082,
-      "CC": 544.75
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 4,
-      "CCD": 5.7396,
-      "CC": 577.15
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 5,
-      "CCD": 6.6345,
-      "CC": 647.29
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 6,
-      "CCD": 7.3186,
-      "CC": 662.01
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 7,
-      "CCD": 8.0492,
-      "CC": 819.69
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 9,
-      "CCD": 9.1399,
-      "CC": 886.05
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 2,
-      "CCD": 4.0738,
-      "CC": 451.84
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 3,
-      "CCD": 5.2177,
-      "CC": 541.86
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 4,
-      "CCD": 5.918,
-      "CC": 588.86
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 5,
-      "CCD": 6.8284,
-      "CC": 657.56
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 6,
-      "CCD": 7.5347,
-      "CC": 671.93
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 7,
-      "CCD": 8.2727,
-      "CC": 831.66
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 9,
-      "CCD": 9.4114,
-      "CC": 903.32
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Neogranel",
-      "Eixos": 2,
-      "CCD": 3.6023,
-      "CC": 451.84
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Neogranel",
-      "Eixos": 3,
-      "CCD": 5.0962,
-      "CC": 541.44
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Neogranel",
-      "Eixos": 4,
-      "CCD": 5.8094,
-      "CC": 596.35
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Neogranel",
-      "Eixos": 5,
-      "CCD": 6.6718,
-      "CC": 657.56
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Neogranel",
-      "Eixos": 6,
-      "CCD": 7.3547,
-      "CC": 671.93
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Neogranel",
-      "Eixos": 7,
-      "CCD": 8.0927,
-      "CC": 831.66
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "Neogranel",
-      "Eixos": 9,
-      "CCD": 9.2027,
-      "CC": 903.32
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 2,
-      "CCD": 4.7845,
-      "CC": 608.79
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 3,
-      "CCD": 5.9154,
-      "CC": 703.16
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 4,
-      "CCD": 6.6285,
-      "CC": 753.03
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 5,
-      "CCD": 7.515,
-      "CC": 820.86
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 6,
-      "CCD": 8.2008,
-      "CC": 836.04
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 7,
-      "CCD": 8.8866,
-      "CC": 981.39
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 9,
-      "CCD": 10.066,
-      "CC": 1072.15
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 2,
-      "CCD": 4.9621,
-      "CC": 632.58
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 3,
-      "CCD": 6.1436,
-      "CC": 732.9
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 4,
-      "CCD": 6.8986,
-      "CC": 789.96
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 5,
-      "CCD": 7.8193,
-      "CC": 861.51
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 6,
-      "CCD": 8.5339,
-      "CC": 878.16
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 7,
-      "CCD": 9.1849,
-      "CC": 1013.95
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 9,
-      "CCD": 10.4138,
-      "CC": 1110.41
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 2,
-      "CCD": 5.3176,
-      "CC": 630.88
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 3,
-      "CCD": 6.6369,
-      "CC": 737.63
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 4,
-      "CCD": 7.502,
-      "CC": 807.63
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 5,
-      "CCD": 8.5039,
-      "CC": 878.98
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 6,
-      "CCD": 9.3034,
-      "CC": 893.35
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 7,
-      "CCD": 10.2495,
-      "CC": 1110.28
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 9,
-      "CCD": 11.5584,
-      "CC": 1197.43
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 3,
-      "CCD": 5.4926,
-      "CC": 645.45
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 4,
-      "CCD": 6.1608,
-      "CC": 682.95
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 5,
-      "CCD": 7.0556,
-      "CC": 753.1
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 6,
-      "CCD": 7.7398,
-      "CC": 767.81
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 7,
-      "CCD": 8.4886,
-      "CC": 930.51
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 9,
-      "CCD": 9.5873,
-      "CC": 999.06
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 2,
-      "CCD": 4.3571,
-      "CC": 549.81
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 3,
-      "CCD": 5.4821,
-      "CC": 642.55
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 4,
-      "CCD": 6.2033,
-      "CC": 694.66
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 5,
-      "CCD": 7.093,
-      "CC": 763.36
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 6,
-      "CCD": 7.7758,
-      "CC": 777.73
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 7,
-      "CCD": 8.5321,
-      "CC": 942.48
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 9,
-      "CCD": 9.6501,
-      "CC": 1016.33
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 5,
-      "CCD": 7.0364,
-      "CC": 757.81
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 6,
-      "CCD": 7.7652,
-      "CC": 784.82
-    },
-    {
-      "Tabela": "A",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 9,
-      "CCD": 9.7444,
-      "CC": 1052.26
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 4,
-      "CCD": 5.218,
-      "CC": 533.4
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 5,
-      "CCD": 5.9334,
-      "CC": 594.62
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 6,
-      "CCD": 6.6063,
-      "CC": 608.99
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 7,
-      "CCD": 7.0381,
-      "CC": 720.31
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 9,
-      "CCD": 7.8292,
-      "CC": 773.22
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 4,
-      "CCD": 5.2831,
-      "CC": 533.4
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 5,
-      "CCD": 5.9986,
-      "CC": 594.62
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 6,
-      "CCD": 6.6714,
-      "CC": 608.99
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 7,
-      "CCD": 7.1032,
-      "CC": 720.31
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 9,
-      "CCD": 7.8943,
-      "CC": 773.22
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 4,
-      "CCD": 6.129,
-      "CC": 584.04
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 5,
-      "CCD": 6.9472,
-      "CC": 645.26
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 6,
-      "CCD": 7.7367,
-      "CC": 659.62
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 7,
-      "CCD": 8.1867,
-      "CC": 775.96
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 9,
-      "CCD": 9.1284,
-      "CC": 831.06
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 4,
-      "CCD": 5.218,
-      "CC": 533.4
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 5,
-      "CCD": 5.9334,
-      "CC": 594.62
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 6,
-      "CCD": 6.6063,
-      "CC": 608.99
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 7,
-      "CCD": 7.0381,
-      "CC": 720.31
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 9,
-      "CCD": 7.8292,
-      "CC": 773.22
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 4,
-      "CCD": 5.218,
-      "CC": 533.4
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 5,
-      "CCD": 5.9334,
-      "CC": 594.62
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 6,
-      "CCD": 6.6063,
-      "CC": 608.99
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 7,
-      "CCD": 7.0381,
-      "CC": 720.31
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 9,
-      "CCD": 7.8292,
-      "CC": 773.22
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Neogranel",
-      "Eixos": 4,
-      "CCD": 5.218,
-      "CC": 533.4
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Neogranel",
-      "Eixos": 5,
-      "CCD": 5.9334,
-      "CC": 594.62
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Neogranel",
-      "Eixos": 6,
-      "CCD": 6.6063,
-      "CC": 608.99
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Neogranel",
-      "Eixos": 7,
-      "CCD": 7.0381,
-      "CC": 720.31
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "Neogranel",
-      "Eixos": 9,
-      "CCD": 7.8292,
-      "CC": 773.22
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 4,
-      "CCD": 6.0347,
-      "CC": 689.44
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 5,
-      "CCD": 6.7502,
-      "CC": 750.65
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 6,
-      "CCD": 7.423,
-      "CC": 765.02
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 7,
-      "CCD": 7.873,
-      "CC": 881.36
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 9,
-      "CCD": 8.6721,
-      "CC": 936.46
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 4,
-      "CCD": 6.0798,
-      "CC": 701.84
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 5,
-      "CCD": 6.7953,
-      "CC": 763.06
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 6,
-      "CCD": 7.4681,
-      "CC": 777.43
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 7,
-      "CCD": 7.9181,
-      "CC": 893.76
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 9,
-      "CCD": 8.7172,
-      "CC": 948.87
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 4,
-      "CCD": 6.7663,
-      "CC": 705.04
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 5,
-      "CCD": 7.5845,
-      "CC": 766.25
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 6,
-      "CCD": 8.374,
-      "CC": 780.62
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 7,
-      "CCD": 8.8477,
-      "CC": 903.48
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 9,
-      "CCD": 9.7997,
-      "CC": 961.43
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 4,
-      "CCD": 5.6391,
-      "CC": 639.21
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 5,
-      "CCD": 6.3546,
-      "CC": 700.42
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 6,
-      "CCD": 7.0274,
-      "CC": 714.79
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 7,
-      "CCD": 7.4774,
-      "CC": 831.13
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 9,
-      "CCD": 8.2766,
-      "CC": 886.23
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 4,
-      "CCD": 5.6391,
-      "CC": 639.21
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 5,
-      "CCD": 6.3546,
-      "CC": 700.42
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 6,
-      "CCD": 7.0274,
-      "CC": 714.79
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 7,
-      "CCD": 7.4774,
-      "CC": 831.13
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 9,
-      "CCD": 8.2766,
-      "CC": 886.23
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 5,
-      "CCD": 5.9334,
-      "CC": 594.62
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 6,
-      "CCD": 6.6063,
-      "CC": 608.99
-    },
-    {
-      "Tabela": "B",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 9,
-      "CCD": 7.8292,
-      "CC": 773.22
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 2,
-      "CCD": 3.3964,
-      "CC": 174.38
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 3,
-      "CCD": 4.3276,
-      "CC": 198.05
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 4,
-      "CCD": 4.9441,
-      "CC": 215.03
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 5,
-      "CCD": 5.6725,
-      "CC": 229.64
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 6,
-      "CCD": 6.3229,
-      "CC": 232.91
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 7,
-      "CCD": 6.7071,
-      "CC": 270.36
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 9,
-      "CCD": 7.6912,
-      "CC": 292.59
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 2,
-      "CCD": 3.4439,
-      "CC": 176.84
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 3,
-      "CCD": 4.3828,
-      "CC": 201.78
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 4,
-      "CCD": 5.0412,
-      "CC": 220.31
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 5,
-      "CCD": 5.7745,
-      "CC": 235.73
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 6,
-      "CCD": 6.4268,
-      "CC": 239.32
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 7,
-      "CCD": 6.7985,
-      "CC": 274.7
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 9,
-      "CCD": 7.7901,
-      "CC": 298.16
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 2,
-      "CCD": 4.0647,
-      "CC": 205.65
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 3,
-      "CCD": 5.1615,
-      "CC": 232.97
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 4,
-      "CCD": 5.9203,
-      "CC": 256.16
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 5,
-      "CCD": 6.756,
-      "CC": 271.54
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 6,
-      "CCD": 7.522,
-      "CC": 274.63
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 7,
-      "CCD": 8.0108,
-      "CC": 329.34
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 9,
-      "CCD": 9.1377,
-      "CC": 351.6
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 3,
-      "CCD": 4.3178,
-      "CC": 196.43
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 4,
-      "CCD": 4.9182,
-      "CC": 210.75
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 5,
-      "CCD": 5.6496,
-      "CC": 225.87
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 6,
-      "CCD": 6.2994,
-      "CC": 229.04
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 7,
-      "CCD": 6.7062,
-      "CC": 270.22
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 9,
-      "CCD": 7.6614,
-      "CC": 287.67
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 2,
-      "CCD": 3.385,
-      "CC": 172.5
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 3,
-      "CCD": 4.3141,
-      "CC": 195.81
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 4,
-      "CCD": 4.9335,
-      "CC": 213.27
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 5,
-      "CCD": 5.663,
-      "CC": 228.08
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 6,
-      "CCD": 6.3124,
-      "CC": 231.17
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 7,
-      "CCD": 6.7218,
-      "CC": 272.8
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 9,
-      "CCD": 7.6839,
-      "CC": 291.39
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Neogranel",
-      "Eixos": 2,
-      "CCD": 3.0047,
-      "CC": 172.5
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Neogranel",
-      "Eixos": 3,
-      "CCD": 4.3135,
-      "CC": 195.72
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Neogranel",
-      "Eixos": 4,
-      "CCD": 4.9432,
-      "CC": 214.89
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Neogranel",
-      "Eixos": 5,
-      "CCD": 5.663,
-      "CC": 228.08
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Neogranel",
-      "Eixos": 6,
-      "CCD": 6.3124,
-      "CC": 231.17
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Neogranel",
-      "Eixos": 7,
-      "CCD": 6.7218,
-      "CC": 272.8
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "Neogranel",
-      "Eixos": 9,
-      "CCD": 7.6839,
-      "CC": 291.39
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 2,
-      "CCD": 3.9329,
-      "CC": 224.77
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 3,
-      "CCD": 4.8748,
-      "CC": 250.19
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 4,
-      "CCD": 5.5294,
-      "CC": 270.47
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 5,
-      "CCD": 6.2578,
-      "CC": 285.09
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 6,
-      "CCD": 6.9083,
-      "CC": 288.36
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 7,
-      "CCD": 7.3121,
-      "CC": 329.05
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 9,
-      "CCD": 8.3048,
-      "CC": 352.7
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 2,
-      "CCD": 3.964,
-      "CC": 229.89
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 3,
-      "CCD": 4.9136,
-      "CC": 256.6
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 4,
-      "CCD": 5.5777,
-      "CC": 278.43
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 5,
-      "CCD": 6.3109,
-      "CC": 293.85
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 6,
-      "CCD": 6.9633,
-      "CC": 297.43
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 7,
-      "CCD": 7.3546,
-      "CC": 336.06
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 9,
-      "CCD": 8.3548,
-      "CC": 360.94
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 2,
-      "CCD": 4.5599,
-      "CC": 253.51
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 3,
-      "CCD": 5.6705,
-      "CC": 283.12
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 4,
-      "CCD": 6.4476,
-      "CC": 310.6
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 5,
-      "CCD": 7.2833,
-      "CC": 325.98
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 6,
-      "CCD": 8.0493,
-      "CC": 329.07
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 7,
-      "CCD": 8.5636,
-      "CC": 388.0
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 9,
-      "CCD": 9.7016,
-      "CC": 412.1
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 3,
-      "CCD": 4.5865,
-      "CC": 237.75
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 4,
-      "CCD": 5.225,
-      "CC": 255.37
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 5,
-      "CCD": 5.9564,
-      "CC": 270.49
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 6,
-      "CCD": 6.6062,
-      "CC": 273.66
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 7,
-      "CCD": 7.0327,
-      "CC": 318.08
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 9,
-      "CCD": 7.9965,
-      "CC": 336.95
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 2,
-      "CCD": 3.643,
-      "CC": 212.06
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 3,
-      "CCD": 4.5827,
-      "CC": 237.13
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 4,
-      "CCD": 5.2403,
-      "CC": 257.89
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 5,
-      "CCD": 5.9698,
-      "CC": 272.7
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 6,
-      "CCD": 6.6192,
-      "CC": 275.79
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 7,
-      "CCD": 7.0483,
-      "CC": 320.66
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 9,
-      "CCD": 8.019,
-      "CC": 340.67
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 5,
-      "CCD": 5.7939,
-      "CC": 249.68
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 6,
-      "CCD": 6.4598,
-      "CC": 255.5
-    },
-    {
-      "Tabela": "C",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 9,
-      "CCD": 7.8784,
-      "CC": 323.48
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 4,
-      "CCD": 4.4985,
-      "CC": 201.32
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 5,
-      "CCD": 5.0713,
-      "CC": 214.52
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 6,
-      "CCD": 5.7107,
-      "CC": 217.61
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 7,
-      "CCD": 5.9267,
-      "CC": 248.8
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelSolido",
-      "Eixos": 9,
-      "CCD": 6.6136,
-      "CC": 263.35
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 4,
-      "CCD": 4.5636,
-      "CC": 201.32
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 5,
-      "CCD": 5.1364,
-      "CC": 214.52
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 6,
-      "CCD": 5.7758,
-      "CC": 217.61
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 7,
-      "CCD": 5.9918,
-      "CC": 248.8
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "GranelLiquido",
-      "Eixos": 9,
-      "CCD": 6.6787,
-      "CC": 263.35
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 4,
-      "CCD": 5.4237,
-      "CC": 234.06
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 5,
-      "CCD": 6.0993,
-      "CC": 247.25
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 6,
-      "CCD": 6.8553,
-      "CC": 250.34
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 7,
-      "CCD": 7.091,
-      "CC": 284.78
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Frigorificada",
-      "Eixos": 9,
-      "CCD": 7.929,
-      "CC": 300.75
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 4,
-      "CCD": 4.4985,
-      "CC": 201.32
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 5,
-      "CCD": 5.0713,
-      "CC": 214.52
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 6,
-      "CCD": 5.7107,
-      "CC": 217.61
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 7,
-      "CCD": 5.9267,
-      "CC": 248.8
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Conteinerizada",
-      "Eixos": 9,
-      "CCD": 6.6136,
-      "CC": 263.35
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 4,
-      "CCD": 4.4985,
-      "CC": 201.32
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 5,
-      "CCD": 5.0713,
-      "CC": 214.52
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 6,
-      "CCD": 5.7107,
-      "CC": 217.61
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 7,
-      "CCD": 5.9267,
-      "CC": 248.8
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "CargaGeral",
-      "Eixos": 9,
-      "CCD": 6.6136,
-      "CC": 263.35
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Neogranel",
-      "Eixos": 4,
-      "CCD": 4.4985,
-      "CC": 201.32
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Neogranel",
-      "Eixos": 5,
-      "CCD": 5.0713,
-      "CC": 214.52
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Neogranel",
-      "Eixos": 6,
-      "CCD": 5.7107,
-      "CC": 217.61
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Neogranel",
-      "Eixos": 7,
-      "CCD": 5.9267,
-      "CC": 248.8
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "Neogranel",
-      "Eixos": 9,
-      "CCD": 6.6136,
-      "CC": 263.35
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 4,
-      "CCD": 5.0838,
-      "CC": 256.77
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 5,
-      "CCD": 5.6566,
-      "CC": 269.96
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 6,
-      "CCD": 6.296,
-      "CC": 273.05
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 7,
-      "CCD": 6.5317,
-      "CC": 307.49
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelSolido",
-      "Eixos": 9,
-      "CCD": 7.2272,
-      "CC": 323.46
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 4,
-      "CCD": 5.1,
-      "CC": 259.44
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 5,
-      "CCD": 5.6728,
-      "CC": 272.63
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 6,
-      "CCD": 6.3122,
-      "CC": 275.73
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 7,
-      "CCD": 6.5479,
-      "CC": 310.16
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaGranelLiquido",
-      "Eixos": 9,
-      "CCD": 7.2434,
-      "CC": 326.13
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 4,
-      "CCD": 5.951,
-      "CC": 288.5
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 5,
-      "CCD": 6.6265,
-      "CC": 301.69
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 6,
-      "CCD": 7.3826,
-      "CC": 304.78
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 7,
-      "CCD": 7.6438,
-      "CC": 343.44
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaFrigorificada",
-      "Eixos": 9,
-      "CCD": 8.493,
-      "CC": 361.25
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 4,
-      "CCD": 4.8053,
-      "CC": 245.95
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 5,
-      "CCD": 5.3781,
-      "CC": 259.14
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 6,
-      "CCD": 6.0175,
-      "CC": 262.23
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 7,
-      "CCD": 6.2532,
-      "CC": 296.67
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaConteinerizada",
-      "Eixos": 9,
-      "CCD": 6.9487,
-      "CC": 312.64
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 4,
-      "CCD": 4.8053,
-      "CC": 245.95
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 5,
-      "CCD": 5.3781,
-      "CC": 259.14
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 6,
-      "CCD": 6.0175,
-      "CC": 262.23
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 7,
-      "CCD": 6.2532,
-      "CC": 296.67
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "PerigosaCargaGeral",
-      "Eixos": 9,
-      "CCD": 6.9487,
-      "CC": 312.64
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 5,
-      "CCD": 5.0713,
-      "CC": 214.52
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 6,
-      "CCD": 5.7107,
-      "CC": 217.61
-    },
-    {
-      "Tabela": "D",
-      "TipoCarga": "CargaGranelPressurizada",
-      "Eixos": 9,
-      "CCD": 6.6136,
-      "CC": 263.35
-    }
+    { "Tabela": "A", "TipoCarga": "GranelSolido", "Eixos": 2, "CCD": 4.0624, "CC": 466.26 },
+    { "Tabela": "A", "TipoCarga": "GranelSolido", "Eixos": 3, "CCD": 5.1968, "CC": 559.03 },
+    { "Tabela": "A", "TipoCarga": "GranelSolido", "Eixos": 4, "CCD": 5.8812, "CC": 604.34 },
+    { "Tabela": "A", "TipoCarga": "GranelSolido", "Eixos": 5, "CCD": 6.7783, "CC": 673.01 },
+    { "Tabela": "A", "TipoCarga": "GranelSolido", "Eixos": 6, "CCD": 7.4721, "CC": 688.37 },
+    { "Tabela": "A", "TipoCarga": "GranelSolido", "Eixos": 7, "CCD": 8.1479, "CC": 830.43 },
+    { "Tabela": "A", "TipoCarga": "GranelSolido", "Eixos": 9, "CCD": 9.3333, "CC": 920.09 },
+
+    { "Tabela": "A", "TipoCarga": "GranelLiquido", "Eixos": 2, "CCD": 4.1373, "CC": 477.78 },
+    { "Tabela": "A", "TipoCarga": "GranelLiquido", "Eixos": 3, "CCD": 5.2936, "CC": 576.58 },
+    { "Tabela": "A", "TipoCarga": "GranelLiquido", "Eixos": 4, "CCD": 6.0374, "CC": 629.16 },
+    { "Tabela": "A", "TipoCarga": "GranelLiquido", "Eixos": 5, "CCD": 6.9482, "CC": 701.60 },
+    { "Tabela": "A", "TipoCarga": "GranelLiquido", "Eixos": 6, "CCD": 7.6474, "CC": 718.45 },
+    { "Tabela": "A", "TipoCarga": "GranelLiquido", "Eixos": 7, "CCD": 8.2880, "CC": 850.83 },
+    { "Tabela": "A", "TipoCarga": "GranelLiquido", "Eixos": 9, "CCD": 9.4944, "CC": 946.26 },
+
+    { "Tabela": "A", "TipoCarga": "Frigorificada", "Eixos": 2, "CCD": 4.7657, "CC": 526.46 },
+    { "Tabela": "A", "TipoCarga": "Frigorificada", "Eixos": 3, "CCD": 6.0876, "CC": 630.94 },
+    { "Tabela": "A", "TipoCarga": "Frigorificada", "Eixos": 4, "CCD": 6.9465, "CC": 695.08 },
+    { "Tabela": "A", "TipoCarga": "Frigorificada", "Eixos": 5, "CCD": 7.9604, "CC": 767.31 },
+    { "Tabela": "A", "TipoCarga": "Frigorificada", "Eixos": 6, "CCD": 8.7692, "CC": 781.85 },
+    { "Tabela": "A", "TipoCarga": "Frigorificada", "Eixos": 7, "CCD": 9.7030, "CC": 994.85 },
+    { "Tabela": "A", "TipoCarga": "Frigorificada", "Eixos": 9, "CCD": 11.0169, "CC": 1080.19 },
+
+    { "Tabela": "A", "TipoCarga": "Conteinerizada", "Eixos": 3, "CCD": 5.1692, "CC": 551.45 },
+    { "Tabela": "A", "TipoCarga": "Conteinerizada", "Eixos": 4, "CCD": 5.8082, "CC": 584.25 },
+    { "Tabela": "A", "TipoCarga": "Conteinerizada", "Eixos": 5, "CCD": 6.7137, "CC": 655.25 },
+    { "Tabela": "A", "TipoCarga": "Conteinerizada", "Eixos": 6, "CCD": 7.4059, "CC": 670.15 },
+    { "Tabela": "A", "TipoCarga": "Conteinerizada", "Eixos": 7, "CCD": 8.1455, "CC": 829.77 },
+    { "Tabela": "A", "TipoCarga": "Conteinerizada", "Eixos": 9, "CCD": 9.2492, "CC": 896.95 },
+
+    { "Tabela": "A", "TipoCarga": "CargaGeral", "Eixos": 2, "CCD": 4.0302, "CC": 457.40 },
+    { "Tabela": "A", "TipoCarga": "CargaGeral", "Eixos": 3, "CCD": 5.1586, "CC": 548.52 },
+    { "Tabela": "A", "TipoCarga": "CargaGeral", "Eixos": 4, "CCD": 5.8513, "CC": 596.10 },
+    { "Tabela": "A", "TipoCarga": "CargaGeral", "Eixos": 5, "CCD": 6.7515, "CC": 665.65 },
+    { "Tabela": "A", "TipoCarga": "CargaGeral", "Eixos": 6, "CCD": 7.4424, "CC": 680.19 },
+    { "Tabela": "A", "TipoCarga": "CargaGeral", "Eixos": 7, "CCD": 8.1896, "CC": 841.89 },
+    { "Tabela": "A", "TipoCarga": "CargaGeral", "Eixos": 9, "CCD": 9.3128, "CC": 914.43 },
+
+    { "Tabela": "A", "TipoCarga": "Neogranel", "Eixos": 2, "CCD": 3.6455, "CC": 457.40 },
+    { "Tabela": "A", "TipoCarga": "Neogranel", "Eixos": 3, "CCD": 5.1570, "CC": 548.10 },
+    { "Tabela": "A", "TipoCarga": "Neogranel", "Eixos": 4, "CCD": 5.8788, "CC": 603.68 },
+    { "Tabela": "A", "TipoCarga": "Neogranel", "Eixos": 5, "CCD": 6.7515, "CC": 665.65 },
+    { "Tabela": "A", "TipoCarga": "Neogranel", "Eixos": 6, "CCD": 7.4424, "CC": 680.19 },
+    { "Tabela": "A", "TipoCarga": "Neogranel", "Eixos": 7, "CCD": 8.1896, "CC": 841.89 },
+    { "Tabela": "A", "TipoCarga": "Neogranel", "Eixos": 9, "CCD": 9.3128, "CC": 914.43 },
+
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelSolido", "Eixos": 2, "CCD": 4.8419, "CC": 616.28 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelSolido", "Eixos": 3, "CCD": 5.9863, "CC": 711.81 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelSolido", "Eixos": 4, "CCD": 6.7080, "CC": 762.29 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelSolido", "Eixos": 5, "CCD": 7.6050, "CC": 830.96 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelSolido", "Eixos": 6, "CCD": 8.2989, "CC": 846.32 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelSolido", "Eixos": 7, "CCD": 8.9931, "CC": 993.46 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelSolido", "Eixos": 9, "CCD": 10.1866, "CC": 1085.34 },
+
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 2, "CCD": 4.9295, "CC": 640.37 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 3, "CCD": 6.0958, "CC": 741.92 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 4, "CCD": 6.8439, "CC": 799.67 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 5, "CCD": 7.7547, "CC": 872.11 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 6, "CCD": 8.4539, "CC": 888.96 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 7, "CCD": 9.1130, "CC": 1026.42 },
+    { "Tabela": "A", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 9, "CCD": 10.3275, "CC": 1124.07 },
+
+    { "Tabela": "A", "TipoCarga": "PerigosaFrigorificada", "Eixos": 2, "CCD": 5.3813, "CC": 638.64 },
+    { "Tabela": "A", "TipoCarga": "PerigosaFrigorificada", "Eixos": 3, "CCD": 6.7162, "CC": 746.70 },
+    { "Tabela": "A", "TipoCarga": "PerigosaFrigorificada", "Eixos": 4, "CCD": 7.5917, "CC": 817.56 },
+    { "Tabela": "A", "TipoCarga": "PerigosaFrigorificada", "Eixos": 5, "CCD": 8.6055, "CC": 889.79 },
+    { "Tabela": "A", "TipoCarga": "PerigosaFrigorificada", "Eixos": 6, "CCD": 9.4144, "CC": 904.33 },
+    { "Tabela": "A", "TipoCarga": "PerigosaFrigorificada", "Eixos": 7, "CCD": 10.3721, "CC": 1123.94 },
+    { "Tabela": "A", "TipoCarga": "PerigosaFrigorificada", "Eixos": 9, "CCD": 11.6966, "CC": 1212.16 },
+
+    { "Tabela": "A", "TipoCarga": "PerigosaConteinerizada", "Eixos": 3, "CCD": 5.5583, "CC": 653.39 },
+    { "Tabela": "A", "TipoCarga": "PerigosaConteinerizada", "Eixos": 4, "CCD": 6.2345, "CC": 691.35 },
+    { "Tabela": "A", "TipoCarga": "PerigosaConteinerizada", "Eixos": 5, "CCD": 7.1400, "CC": 762.36 },
+    { "Tabela": "A", "TipoCarga": "PerigosaConteinerizada", "Eixos": 6, "CCD": 7.8322, "CC": 777.26 },
+    { "Tabela": "A", "TipoCarga": "PerigosaConteinerizada", "Eixos": 7, "CCD": 8.5903, "CC": 941.96 },
+    { "Tabela": "A", "TipoCarga": "PerigosaConteinerizada", "Eixos": 9, "CCD": 9.7021, "CC": 1011.35 },
+
+    { "Tabela": "A", "TipoCarga": "PerigosaCargaGeral", "Eixos": 2, "CCD": 4.4093, "CC": 556.58 },
+    { "Tabela": "A", "TipoCarga": "PerigosaCargaGeral", "Eixos": 3, "CCD": 5.5477, "CC": 650.46 },
+    { "Tabela": "A", "TipoCarga": "PerigosaCargaGeral", "Eixos": 4, "CCD": 6.2776, "CC": 703.21 },
+    { "Tabela": "A", "TipoCarga": "PerigosaCargaGeral", "Eixos": 5, "CCD": 7.1778, "CC": 772.75 },
+    { "Tabela": "A", "TipoCarga": "PerigosaCargaGeral", "Eixos": 6, "CCD": 7.8687, "CC": 787.30 },
+    { "Tabela": "A", "TipoCarga": "PerigosaCargaGeral", "Eixos": 7, "CCD": 8.6343, "CC": 954.07 },
+    { "Tabela": "A", "TipoCarga": "PerigosaCargaGeral", "Eixos": 9, "CCD": 9.7656, "CC": 1028.83 },
+
+    { "Tabela": "A", "TipoCarga": "CargaGranelPressurizada", "Eixos": 5, "CCD": 7.1205, "CC": 767.13 },
+    { "Tabela": "A", "TipoCarga": "CargaGranelPressurizada", "Eixos": 6, "CCD": 7.8579, "CC": 794.47 },
+    { "Tabela": "A", "TipoCarga": "CargaGranelPressurizada", "Eixos": 9, "CCD": 9.8611, "CC": 1065.21 },
+
+    { "Tabela": "B", "TipoCarga": "GranelSolido", "Eixos": 4, "CCD": 5.2801, "CC": 539.97 },
+    { "Tabela": "B", "TipoCarga": "GranelSolido", "Eixos": 5, "CCD": 6.0040, "CC": 601.93 },
+    { "Tabela": "B", "TipoCarga": "GranelSolido", "Eixos": 6, "CCD": 6.6848, "CC": 616.48 },
+    { "Tabela": "B", "TipoCarga": "GranelSolido", "Eixos": 7, "CCD": 7.1219, "CC": 729.17 },
+    { "Tabela": "B", "TipoCarga": "GranelSolido", "Eixos": 9, "CCD": 7.9223, "CC": 782.73 },
+
+    { "Tabela": "B", "TipoCarga": "GranelLiquido", "Eixos": 4, "CCD": 5.3460, "CC": 539.97 },
+    { "Tabela": "B", "TipoCarga": "GranelLiquido", "Eixos": 5, "CCD": 6.0700, "CC": 601.93 },
+    { "Tabela": "B", "TipoCarga": "GranelLiquido", "Eixos": 6, "CCD": 6.7507, "CC": 616.48 },
+    { "Tabela": "B", "TipoCarga": "GranelLiquido", "Eixos": 7, "CCD": 7.1878, "CC": 729.17 },
+    { "Tabela": "B", "TipoCarga": "GranelLiquido", "Eixos": 9, "CCD": 7.9883, "CC": 782.73 },
+
+    { "Tabela": "B", "TipoCarga": "Frigorificada", "Eixos": 4, "CCD": 6.2018, "CC": 591.23 },
+    { "Tabela": "B", "TipoCarga": "Frigorificada", "Eixos": 5, "CCD": 7.0296, "CC": 653.19 },
+    { "Tabela": "B", "TipoCarga": "Frigorificada", "Eixos": 6, "CCD": 7.8284, "CC": 667.74 },
+    { "Tabela": "B", "TipoCarga": "Frigorificada", "Eixos": 7, "CCD": 8.2840, "CC": 785.50 },
+    { "Tabela": "B", "TipoCarga": "Frigorificada", "Eixos": 9, "CCD": 9.2367, "CC": 841.29 },
+
+    { "Tabela": "B", "TipoCarga": "Conteinerizada", "Eixos": 4, "CCD": 5.2801, "CC": 539.97 },
+    { "Tabela": "B", "TipoCarga": "Conteinerizada", "Eixos": 5, "CCD": 6.0040, "CC": 601.93 },
+    { "Tabela": "B", "TipoCarga": "Conteinerizada", "Eixos": 6, "CCD": 6.6848, "CC": 616.48 },
+    { "Tabela": "B", "TipoCarga": "Conteinerizada", "Eixos": 7, "CCD": 7.1219, "CC": 729.17 },
+    { "Tabela": "B", "TipoCarga": "Conteinerizada", "Eixos": 9, "CCD": 7.9223, "CC": 782.73 },
+
+    { "Tabela": "B", "TipoCarga": "CargaGeral", "Eixos": 4, "CCD": 5.2801, "CC": 539.97 },
+    { "Tabela": "B", "TipoCarga": "CargaGeral", "Eixos": 5, "CCD": 6.0040, "CC": 601.93 },
+    { "Tabela": "B", "TipoCarga": "CargaGeral", "Eixos": 6, "CCD": 6.6848, "CC": 616.48 },
+    { "Tabela": "B", "TipoCarga": "CargaGeral", "Eixos": 7, "CCD": 7.1219, "CC": 729.17 },
+    { "Tabela": "B", "TipoCarga": "CargaGeral", "Eixos": 9, "CCD": 7.9223, "CC": 782.73 },
+
+    { "Tabela": "B", "TipoCarga": "Neogranel", "Eixos": 4, "CCD": 5.2801, "CC": 539.97 },
+    { "Tabela": "B", "TipoCarga": "Neogranel", "Eixos": 5, "CCD": 6.0040, "CC": 601.93 },
+    { "Tabela": "B", "TipoCarga": "Neogranel", "Eixos": 6, "CCD": 6.6848, "CC": 616.48 },
+    { "Tabela": "B", "TipoCarga": "Neogranel", "Eixos": 7, "CCD": 7.1219, "CC": 729.17 },
+    { "Tabela": "B", "TipoCarga": "Neogranel", "Eixos": 9, "CCD": 7.9223, "CC": 782.73 },
+
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelSolido", "Eixos": 4, "CCD": 6.1068, "CC": 697.92 },
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelSolido", "Eixos": 5, "CCD": 6.8308, "CC": 759.89 },
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelSolido", "Eixos": 6, "CCD": 7.5116, "CC": 774.43 },
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelSolido", "Eixos": 7, "CCD": 7.9671, "CC": 892.20 },
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelSolido", "Eixos": 9, "CCD": 8.7756, "CC": 947.98 },
+
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 4, "CCD": 6.1525, "CC": 710.48 },
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 5, "CCD": 6.8765, "CC": 772.44 },
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 6, "CCD": 7.5572, "CC": 786.99 },
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 7, "CCD": 8.0128, "CC": 904.75 },
+    { "Tabela": "B", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 9, "CCD": 8.8213, "CC": 960.54 },
+
+    { "Tabela": "B", "TipoCarga": "PerigosaFrigorificada", "Eixos": 4, "CCD": 6.8469, "CC": 713.71 },
+    { "Tabela": "B", "TipoCarga": "PerigosaFrigorificada", "Eixos": 5, "CCD": 7.6748, "CC": 775.68 },
+    { "Tabela": "B", "TipoCarga": "PerigosaFrigorificada", "Eixos": 6, "CCD": 8.4735, "CC": 790.22 },
+    { "Tabela": "B", "TipoCarga": "PerigosaFrigorificada", "Eixos": 7, "CCD": 8.9531, "CC": 914.59 },
+    { "Tabela": "B", "TipoCarga": "PerigosaFrigorificada", "Eixos": 9, "CCD": 9.9163, "CC": 973.26 },
+
+    { "Tabela": "B", "TipoCarga": "PerigosaConteinerizada", "Eixos": 4, "CCD": 5.7064, "CC": 647.07 },
+    { "Tabela": "B", "TipoCarga": "PerigosaConteinerizada", "Eixos": 5, "CCD": 6.4303, "CC": 709.04 },
+    { "Tabela": "B", "TipoCarga": "PerigosaConteinerizada", "Eixos": 6, "CCD": 7.1111, "CC": 723.58 },
+    { "Tabela": "B", "TipoCarga": "PerigosaConteinerizada", "Eixos": 7, "CCD": 7.5667, "CC": 841.35 },
+    { "Tabela": "B", "TipoCarga": "PerigosaConteinerizada", "Eixos": 9, "CCD": 8.3752, "CC": 897.13 },
+
+    { "Tabela": "B", "TipoCarga": "PerigosaCargaGeral", "Eixos": 4, "CCD": 5.7064, "CC": 647.07 },
+    { "Tabela": "B", "TipoCarga": "PerigosaCargaGeral", "Eixos": 5, "CCD": 6.4303, "CC": 709.04 },
+    { "Tabela": "B", "TipoCarga": "PerigosaCargaGeral", "Eixos": 6, "CCD": 7.1111, "CC": 723.58 },
+    { "Tabela": "B", "TipoCarga": "PerigosaCargaGeral", "Eixos": 7, "CCD": 7.5667, "CC": 841.35 },
+    { "Tabela": "B", "TipoCarga": "PerigosaCargaGeral", "Eixos": 9, "CCD": 8.3752, "CC": 897.13 },
+
+    { "Tabela": "B", "TipoCarga": "CargaGranelPressurizada", "Eixos": 5, "CCD": 6.0040, "CC": 601.93 },
+    { "Tabela": "B", "TipoCarga": "CargaGranelPressurizada", "Eixos": 6, "CCD": 6.6848, "CC": 616.48 },
+    { "Tabela": "B", "TipoCarga": "CargaGranelPressurizada", "Eixos": 9, "CCD": 7.9223, "CC": 782.73 },
+
+    { "Tabela": "C", "TipoCarga": "GranelSolido", "Eixos": 2, "CCD": 3.4368, "CC": 176.53 },
+    { "Tabela": "C", "TipoCarga": "GranelSolido", "Eixos": 3, "CCD": 4.3790, "CC": 200.48 },
+    { "Tabela": "C", "TipoCarga": "GranelSolido", "Eixos": 4, "CCD": 5.0028, "CC": 217.67 },
+    { "Tabela": "C", "TipoCarga": "GranelSolido", "Eixos": 5, "CCD": 5.7399, "CC": 232.47 },
+    { "Tabela": "C", "TipoCarga": "GranelSolido", "Eixos": 6, "CCD": 6.3979, "CC": 235.78 },
+    { "Tabela": "C", "TipoCarga": "GranelSolido", "Eixos": 7, "CCD": 6.7868, "CC": 273.69 },
+    { "Tabela": "C", "TipoCarga": "GranelSolido", "Eixos": 9, "CCD": 7.7827, "CC": 296.19 },
+
+    { "Tabela": "C", "TipoCarga": "GranelLiquido", "Eixos": 2, "CCD": 3.4849, "CC": 179.01 },
+    { "Tabela": "C", "TipoCarga": "GranelLiquido", "Eixos": 3, "CCD": 4.4349, "CC": 204.26 },
+    { "Tabela": "C", "TipoCarga": "GranelLiquido", "Eixos": 4, "CCD": 5.1012, "CC": 223.02 },
+    { "Tabela": "C", "TipoCarga": "GranelLiquido", "Eixos": 5, "CCD": 5.8431, "CC": 238.63 },
+    { "Tabela": "C", "TipoCarga": "GranelLiquido", "Eixos": 6, "CCD": 6.5031, "CC": 242.26 },
+    { "Tabela": "C", "TipoCarga": "GranelLiquido", "Eixos": 7, "CCD": 6.8794, "CC": 278.08 },
+    { "Tabela": "C", "TipoCarga": "GranelLiquido", "Eixos": 9, "CCD": 7.8828, "CC": 301.83 },
+
+    { "Tabela": "C", "TipoCarga": "Frigorificada", "Eixos": 2, "CCD": 4.1130, "CC": 208.18 },
+    { "Tabela": "C", "TipoCarga": "Frigorificada", "Eixos": 3, "CCD": 5.2226, "CC": 235.84 },
+    { "Tabela": "C", "TipoCarga": "Frigorificada", "Eixos": 4, "CCD": 5.9906, "CC": 259.32 },
+    { "Tabela": "C", "TipoCarga": "Frigorificada", "Eixos": 5, "CCD": 6.8361, "CC": 274.88 },
+    { "Tabela": "C", "TipoCarga": "Frigorificada", "Eixos": 6, "CCD": 7.6111, "CC": 278.01 },
+    { "Tabela": "C", "TipoCarga": "Frigorificada", "Eixos": 7, "CCD": 8.1059, "CC": 333.39 },
+    { "Tabela": "C", "TipoCarga": "Frigorificada", "Eixos": 9, "CCD": 9.2461, "CC": 355.92 },
+
+    { "Tabela": "C", "TipoCarga": "Conteinerizada", "Eixos": 3, "CCD": 4.3691, "CC": 198.85 },
+    { "Tabela": "C", "TipoCarga": "Conteinerizada", "Eixos": 4, "CCD": 4.9766, "CC": 213.34 },
+    { "Tabela": "C", "TipoCarga": "Conteinerizada", "Eixos": 5, "CCD": 5.7167, "CC": 228.64 },
+    { "Tabela": "C", "TipoCarga": "Conteinerizada", "Eixos": 6, "CCD": 6.3741, "CC": 231.85 },
+    { "Tabela": "C", "TipoCarga": "Conteinerizada", "Eixos": 7, "CCD": 6.7860, "CC": 273.54 },
+    { "Tabela": "C", "TipoCarga": "Conteinerizada", "Eixos": 9, "CCD": 7.7525, "CC": 291.21 },
+
+    { "Tabela": "C", "TipoCarga": "CargaGeral", "Eixos": 2, "CCD": 3.4253, "CC": 174.62 },
+    { "Tabela": "C", "TipoCarga": "CargaGeral", "Eixos": 3, "CCD": 4.3653, "CC": 198.22 },
+    { "Tabela": "C", "TipoCarga": "CargaGeral", "Eixos": 4, "CCD": 4.9921, "CC": 215.90 },
+    { "Tabela": "C", "TipoCarga": "CargaGeral", "Eixos": 5, "CCD": 5.7302, "CC": 230.88 },
+    { "Tabela": "C", "TipoCarga": "CargaGeral", "Eixos": 6, "CCD": 6.3872, "CC": 234.02 },
+    { "Tabela": "C", "TipoCarga": "CargaGeral", "Eixos": 7, "CCD": 6.8018, "CC": 276.15 },
+    { "Tabela": "C", "TipoCarga": "CargaGeral", "Eixos": 9, "CCD": 7.7753, "CC": 294.97 },
+
+    { "Tabela": "C", "TipoCarga": "Neogranel", "Eixos": 2, "CCD": 3.0405, "CC": 174.62 },
+    { "Tabela": "C", "TipoCarga": "Neogranel", "Eixos": 3, "CCD": 4.3647, "CC": 198.13 },
+    { "Tabela": "C", "TipoCarga": "Neogranel", "Eixos": 4, "CCD": 5.0020, "CC": 217.53 },
+    { "Tabela": "C", "TipoCarga": "Neogranel", "Eixos": 5, "CCD": 5.7302, "CC": 230.88 },
+    { "Tabela": "C", "TipoCarga": "Neogranel", "Eixos": 6, "CCD": 6.3872, "CC": 234.02 },
+    { "Tabela": "C", "TipoCarga": "Neogranel", "Eixos": 7, "CCD": 6.8018, "CC": 276.15 },
+    { "Tabela": "C", "TipoCarga": "Neogranel", "Eixos": 9, "CCD": 7.7753, "CC": 294.97 },
+
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelSolido", "Eixos": 2, "CCD": 3.9799, "CC": 227.53 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelSolido", "Eixos": 3, "CCD": 4.9329, "CC": 253.27 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelSolido", "Eixos": 4, "CCD": 5.5954, "CC": 273.80 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelSolido", "Eixos": 5, "CCD": 6.3324, "CC": 288.59 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelSolido", "Eixos": 6, "CCD": 6.9905, "CC": 291.90 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelSolido", "Eixos": 7, "CCD": 7.3993, "CC": 333.09 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelSolido", "Eixos": 9, "CCD": 8.4038, "CC": 357.03 },
+
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 2, "CCD": 4.0114, "CC": 232.72 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 3, "CCD": 4.9722, "CC": 259.75 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 4, "CCD": 5.6442, "CC": 281.85 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 5, "CCD": 6.3861, "CC": 297.46 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 6, "CCD": 7.0461, "CC": 301.09 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 7, "CCD": 7.4423, "CC": 340.20 },
+    { "Tabela": "C", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 9, "CCD": 8.4544, "CC": 365.38 },
+
+    { "Tabela": "C", "TipoCarga": "PerigosaFrigorificada", "Eixos": 2, "CCD": 4.6142, "CC": 256.62 },
+    { "Tabela": "C", "TipoCarga": "PerigosaFrigorificada", "Eixos": 3, "CCD": 5.7380, "CC": 286.60 },
+    { "Tabela": "C", "TipoCarga": "PerigosaFrigorificada", "Eixos": 4, "CCD": 6.5243, "CC": 314.43 },
+    { "Tabela": "C", "TipoCarga": "PerigosaFrigorificada", "Eixos": 5, "CCD": 7.3698, "CC": 329.99 },
+    { "Tabela": "C", "TipoCarga": "PerigosaFrigorificada", "Eixos": 6, "CCD": 8.1448, "CC": 333.12 },
+    { "Tabela": "C", "TipoCarga": "PerigosaFrigorificada", "Eixos": 7, "CCD": 8.6655, "CC": 392.77 },
+    { "Tabela": "C", "TipoCarga": "PerigosaFrigorificada", "Eixos": 9, "CCD": 9.8170, "CC": 417.17 },
+
+    { "Tabela": "C", "TipoCarga": "PerigosaConteinerizada", "Eixos": 3, "CCD": 4.6410, "CC": 240.68 },
+    { "Tabela": "C", "TipoCarga": "PerigosaConteinerizada", "Eixos": 4, "CCD": 5.2872, "CC": 258.51 },
+    { "Tabela": "C", "TipoCarga": "PerigosaConteinerizada", "Eixos": 5, "CCD": 6.0273, "CC": 273.81 },
+    { "Tabela": "C", "TipoCarga": "PerigosaConteinerizada", "Eixos": 6, "CCD": 6.6847, "CC": 277.02 },
+    { "Tabela": "C", "TipoCarga": "PerigosaConteinerizada", "Eixos": 7, "CCD": 7.1165, "CC": 322.00 },
+    { "Tabela": "C", "TipoCarga": "PerigosaConteinerizada", "Eixos": 9, "CCD": 8.0916, "CC": 341.09 },
+
+    { "Tabela": "C", "TipoCarga": "PerigosaCargaGeral", "Eixos": 2, "CCD": 3.6864, "CC": 214.66 },
+    { "Tabela": "C", "TipoCarga": "PerigosaCargaGeral", "Eixos": 3, "CCD": 4.6372, "CC": 240.04 },
+    { "Tabela": "C", "TipoCarga": "PerigosaCargaGeral", "Eixos": 4, "CCD": 5.3027, "CC": 261.07 },
+    { "Tabela": "C", "TipoCarga": "PerigosaCargaGeral", "Eixos": 5, "CCD": 6.0408, "CC": 276.05 },
+    { "Tabela": "C", "TipoCarga": "PerigosaCargaGeral", "Eixos": 6, "CCD": 6.6978, "CC": 279.19 },
+    { "Tabela": "C", "TipoCarga": "PerigosaCargaGeral", "Eixos": 7, "CCD": 7.1323, "CC": 324.61 },
+    { "Tabela": "C", "TipoCarga": "PerigosaCargaGeral", "Eixos": 9, "CCD": 8.1145, "CC": 344.86 },
+
+    { "Tabela": "C", "TipoCarga": "CargaGranelPressurizada", "Eixos": 5, "CCD": 5.8628, "CC": 252.75 },
+    { "Tabela": "C", "TipoCarga": "CargaGranelPressurizada", "Eixos": 6, "CCD": 6.5365, "CC": 258.64 },
+    { "Tabela": "C", "TipoCarga": "CargaGranelPressurizada", "Eixos": 9, "CCD": 7.9722, "CC": 327.46 },
+
+    { "Tabela": "D", "TipoCarga": "GranelSolido", "Eixos": 4, "CCD": 4.5517, "CC": 203.80 },
+    { "Tabela": "D", "TipoCarga": "GranelSolido", "Eixos": 5, "CCD": 5.1313, "CC": 217.15 },
+    { "Tabela": "D", "TipoCarga": "GranelSolido", "Eixos": 6, "CCD": 5.7781, "CC": 220.29 },
+    { "Tabela": "D", "TipoCarga": "GranelSolido", "Eixos": 7, "CCD": 5.9968, "CC": 251.86 },
+    { "Tabela": "D", "TipoCarga": "GranelSolido", "Eixos": 9, "CCD": 6.6918, "CC": 266.59 },
+
+    { "Tabela": "D", "TipoCarga": "GranelLiquido", "Eixos": 4, "CCD": 4.6177, "CC": 203.80 },
+    { "Tabela": "D", "TipoCarga": "GranelLiquido", "Eixos": 5, "CCD": 5.1972, "CC": 217.15 },
+    { "Tabela": "D", "TipoCarga": "GranelLiquido", "Eixos": 6, "CCD": 5.8441, "CC": 220.29 },
+    { "Tabela": "D", "TipoCarga": "GranelLiquido", "Eixos": 7, "CCD": 6.0628, "CC": 251.86 },
+    { "Tabela": "D", "TipoCarga": "GranelLiquido", "Eixos": 9, "CCD": 6.7577, "CC": 266.59 },
+
+    { "Tabela": "D", "TipoCarga": "Frigorificada", "Eixos": 4, "CCD": 5.4879, "CC": 236.94 },
+    { "Tabela": "D", "TipoCarga": "Frigorificada", "Eixos": 5, "CCD": 6.1713, "CC": 250.29 },
+    { "Tabela": "D", "TipoCarga": "Frigorificada", "Eixos": 6, "CCD": 6.9362, "CC": 253.42 },
+    { "Tabela": "D", "TipoCarga": "Frigorificada", "Eixos": 7, "CCD": 7.1748, "CC": 288.28 },
+    { "Tabela": "D", "TipoCarga": "Frigorificada", "Eixos": 9, "CCD": 8.0226, "CC": 304.45 },
+
+    { "Tabela": "D", "TipoCarga": "Conteinerizada", "Eixos": 4, "CCD": 4.5517, "CC": 203.80 },
+    { "Tabela": "D", "TipoCarga": "Conteinerizada", "Eixos": 5, "CCD": 5.1313, "CC": 217.15 },
+    { "Tabela": "D", "TipoCarga": "Conteinerizada", "Eixos": 6, "CCD": 5.7781, "CC": 220.29 },
+    { "Tabela": "D", "TipoCarga": "Conteinerizada", "Eixos": 7, "CCD": 5.9968, "CC": 251.86 },
+    { "Tabela": "D", "TipoCarga": "Conteinerizada", "Eixos": 9, "CCD": 6.6918, "CC": 266.59 },
+
+    { "Tabela": "D", "TipoCarga": "CargaGeral", "Eixos": 4, "CCD": 4.5517, "CC": 203.80 },
+    { "Tabela": "D", "TipoCarga": "CargaGeral", "Eixos": 5, "CCD": 5.1313, "CC": 217.15 },
+    { "Tabela": "D", "TipoCarga": "CargaGeral", "Eixos": 6, "CCD": 5.7781, "CC": 220.29 },
+    { "Tabela": "D", "TipoCarga": "CargaGeral", "Eixos": 7, "CCD": 5.9968, "CC": 251.86 },
+    { "Tabela": "D", "TipoCarga": "CargaGeral", "Eixos": 9, "CCD": 6.6918, "CC": 266.59 },
+
+    { "Tabela": "D", "TipoCarga": "Neogranel", "Eixos": 4, "CCD": 4.5517, "CC": 203.80 },
+    { "Tabela": "D", "TipoCarga": "Neogranel", "Eixos": 5, "CCD": 5.1313, "CC": 217.15 },
+    { "Tabela": "D", "TipoCarga": "Neogranel", "Eixos": 6, "CCD": 5.7781, "CC": 220.29 },
+    { "Tabela": "D", "TipoCarga": "Neogranel", "Eixos": 7, "CCD": 5.9968, "CC": 251.86 },
+    { "Tabela": "D", "TipoCarga": "Neogranel", "Eixos": 9, "CCD": 6.6918, "CC": 266.59 },
+
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelSolido", "Eixos": 4, "CCD": 5.1443, "CC": 259.93 },
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelSolido", "Eixos": 5, "CCD": 5.7238, "CC": 273.28 },
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelSolido", "Eixos": 6, "CCD": 6.3707, "CC": 276.41 },
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelSolido", "Eixos": 7, "CCD": 6.6093, "CC": 311.27 },
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelSolido", "Eixos": 9, "CCD": 7.3129, "CC": 327.44 },
+
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 4, "CCD": 5.1607, "CC": 262.63 },
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 5, "CCD": 5.7402, "CC": 275.99 },
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 6, "CCD": 6.3871, "CC": 279.12 },
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 7, "CCD": 6.6257, "CC": 313.98 },
+    { "Tabela": "D", "TipoCarga": "PerigosaGranelLiquido", "Eixos": 9, "CCD": 7.3293, "CC": 330.14 },
+
+    { "Tabela": "D", "TipoCarga": "PerigosaFrigorificada", "Eixos": 4, "CCD": 6.0216, "CC": 292.05 },
+    { "Tabela": "D", "TipoCarga": "PerigosaFrigorificada", "Eixos": 5, "CCD": 6.7050, "CC": 305.40 },
+    { "Tabela": "D", "TipoCarga": "PerigosaFrigorificada", "Eixos": 6, "CCD": 7.4699, "CC": 308.53 },
+    { "Tabela": "D", "TipoCarga": "PerigosaFrigorificada", "Eixos": 7, "CCD": 7.7344, "CC": 347.66 },
+    { "Tabela": "D", "TipoCarga": "PerigosaFrigorificada", "Eixos": 9, "CCD": 8.5935, "CC": 365.69 },
+
+    { "Tabela": "D", "TipoCarga": "PerigosaConteinerizada", "Eixos": 4, "CCD": 4.8623, "CC": 248.97 },
+    { "Tabela": "D", "TipoCarga": "PerigosaConteinerizada", "Eixos": 5, "CCD": 5.4419, "CC": 262.32 },
+    { "Tabela": "D", "TipoCarga": "PerigosaConteinerizada", "Eixos": 6, "CCD": 6.0887, "CC": 265.46 },
+    { "Tabela": "D", "TipoCarga": "PerigosaConteinerizada", "Eixos": 7, "CCD": 6.3273, "CC": 300.32 },
+    { "Tabela": "D", "TipoCarga": "PerigosaConteinerizada", "Eixos": 9, "CCD": 7.0310, "CC": 316.48 },
+
+    { "Tabela": "D", "TipoCarga": "PerigosaCargaGeral", "Eixos": 4, "CCD": 4.8623, "CC": 248.97 },
+    { "Tabela": "D", "TipoCarga": "PerigosaCargaGeral", "Eixos": 5, "CCD": 5.4419, "CC": 262.32 },
+    { "Tabela": "D", "TipoCarga": "PerigosaCargaGeral", "Eixos": 6, "CCD": 6.0887, "CC": 265.46 },
+    { "Tabela": "D", "TipoCarga": "PerigosaCargaGeral", "Eixos": 7, "CCD": 6.3273, "CC": 300.32 },
+    { "Tabela": "D", "TipoCarga": "PerigosaCargaGeral", "Eixos": 9, "CCD": 7.0310, "CC": 316.48 },
+
+    { "Tabela": "D", "TipoCarga": "CargaGranelPressurizada", "Eixos": 5, "CCD": 5.1313, "CC": 217.15 },
+    { "Tabela": "D", "TipoCarga": "CargaGranelPressurizada", "Eixos": 6, "CCD": 5.7781, "CC": 220.29 },
+    { "Tabela": "D", "TipoCarga": "CargaGranelPressurizada", "Eixos": 9, "CCD": 6.6918, "CC": 266.59 }
   ]
 }
